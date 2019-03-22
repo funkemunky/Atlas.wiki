@@ -1,2 +1,4 @@
-## Home
-- [Getting Started](https://github.com/funkemunky/Atlas/wiki)
+#[Home](https://github.com/funkemunky/Atlas/wiki)
+* Test1
+* Test2
+#[Packets](https://github.com/funkemunky/Atlas/wiki/Atlas-Packet-System)
