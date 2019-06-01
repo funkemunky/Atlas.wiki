@@ -1,4 +1,4 @@
-Working with packets has never been easier using Atlas's API. Compatibility ranging from 1.7.10-1.14, handled automatically, and no need google each field of the packet every time you work on your project. 
+Working with packets has never been easier using Atlas's API. This system is based off aadnk's [TinyProtocol](https://github.com/aadnk/ProtocolLib/blob/master/modules/TinyProtocol/src/main/java/com/comphenix/tinyprotocol/TinyProtocol.java). Compatibility ranging from 1.7.10-1.14, handled automatically, and no need google each field of the packet every time you work on your project. 
 
 ## Events
 ```java
