@@ -1,5 +1,5 @@
 # [Home](https://github.com/funkemunky/Atlas/wiki)
-# [Packets](https://github.com/funkemunky/Atlas/wiki/Atlas-Packet-System)
+# [Packets](https://github.com/funkemunky/Atlas/wiki/Packets)
 * Receive
 * Sent
 # [Annotations](https://github.com/funkemunky/Atlas/wiki/Annotations)
