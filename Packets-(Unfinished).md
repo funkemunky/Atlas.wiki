@@ -38,3 +38,14 @@ getType() | String | Returns the parsed name of the packet.
 getTimeStamp() | long | Returns the exact time the packet was received.
 setPacket(Object) | void | Allows modification of the vanilla packet class.
 setCancelled(boolean) | void | Set the event as cancelled.
+
+## PacketSendEvent
+Field       | Identifier | Usage
+------------|------------|-------------
+getPlayer() | Player | Get the player that the packet was sent to.
+getPacket() | Object | Returns the vanilla class sent through the netty connection.
+isCancelled() | boolean | Returns whether or not the event was cancelled.
+getType() | String | Returns the parsed name of the packet.
+getTimeStamp() | long | Returns the exact time the packet was sent.
+setPacket(Object) | void | Allows modification of the vanilla packet class.
+setCancelled(boolean) | void | Set the event as cancelled.
