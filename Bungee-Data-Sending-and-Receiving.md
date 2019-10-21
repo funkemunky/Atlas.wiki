@@ -17,13 +17,18 @@ This is how I use this functionality in Kauri. Here, I am sending a player's UUI
 ```java
 public void flag(String information) {
         final String info = information
-                .replace("%p", String.valueOf(data.lagInfo.ping))
-                .replace("%t", String.valueOf(MathUtils.round(Kauri.INSTANCE.tps, 2)));
+                .replace("%p", 
+                     String.valueOf(data.lagInfo.ping))
+                .replace("%t", 
+                     String.valueOf(MathUtils.round(Kauri.INSTANCE.tps, 2)));
         if(Config.bungeeAlerts) {
             try {
                 Atlas.getInstance().getBungeeManager()
-                        .sendObjects("ALL", data.getPlayer().getUniqueId(), checkName,
-                                MathUtils.round(vl, 2), info);
+                        .sendObjects("ALL", 
+                                data.getPlayer().getUniqueId(),
+                                checkName,
+                                MathUtils.round(vl, 2), 
+                                info);
             } catch (IOException e) {
                 e.printStackTrace();
             }
