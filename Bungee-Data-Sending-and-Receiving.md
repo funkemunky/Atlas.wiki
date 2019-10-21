@@ -1,4 +1,4 @@
-# Sending Data Across Servers
+# Sending
 You can send data across servers using the BungeeManager#sendObjects method. You do not need the AtlasBungee addon for this functionality.
 
 ## Method Information
@@ -36,7 +36,7 @@ public void flag(String information) {
 }
 ```
 
-# Receiving Data Sent
+# Receiving
 You can use the BungeeReceiveEvent AtlasEvent to receive the data sent.
 
 ## Event Information
